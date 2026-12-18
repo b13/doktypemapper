@@ -10,8 +10,9 @@ Find more about how we use this extension at b13, including examples, [in this b
 
 ## Installation
 
-Install this extension via `composer req b13/doktypemapper` and activate
-the extension in the Extension Manager of your TYPO3 installation.
+Install this extension via `composer req b13/doktypemapper` and add the site set
+"Doktypemapper" (`b13/doktypemapper`) to the dependencies of your site configuration
+or of your own site set.
 
 Once installed, add a new configuration ``doktype`` to your Backend-Layouts.
 
