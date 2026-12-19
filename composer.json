@@ -2,7 +2,12 @@
 	"name": "b13/doktypemapper",
 	"type": "typo3-cms-extension",
 	"description": "Maps your page.doktype to page.backend_layout",
-	"homepage": "https://b13.com",
+	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=doktypemapper",
+	"support": {
+		"docs": "https://github.com/b13/doktypemapper#readme",
+		"source": "https://github.com/b13/doktypemapper",
+		"issues": "https://github.com/b13/doktypemapper/issues"
+	},
 	"license": ["GPL-2.0-or-later"],
 	"extra": {
 		"typo3/cms": {
